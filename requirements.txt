@@ -1,0 +1,45 @@
+# Backend direct dependencies only.
+# Avoid pinning transitive dependencies, especially with Python 3.14.
+
+# API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
+python-multipart>=0.0.20,<1.0
+email-validator>=2.2,<3.0
+python-dotenv>=1.1,<2.0
+requests>=2.32,<3.0
+validators>=0.34,<1.0
+
+# Data / scientific stack
+numpy>=2.2,<3.0
+pandas>=2.2,<3.0
+scipy>=1.15,<2.0
+xarray>=2025.3
+netCDF4>=1.7,<2.0
+Bottleneck>=1.4,<2.0
+numexpr>=2.10,<3.0
+
+# Power system modelling / optimization
+pypsa>=0.34,<1.0
+linopy>=0.5,<1.0
+highspy>=1.10,<2.0
+
+# Geography / geometry
+# pyogrio is intentionally not pinned because old versions try to build from source
+# and require gdal-config on macOS/Python 3.14.
+geopandas>=1.1,<2.0
+shapely>=2.0,<3.0
+pyproj>=3.7,<4.0
+pyogrio>=0.11,<1.0
+
+# Plotting
+matplotlib>=3.10,<4.0
+seaborn>=0.13,<1.0
+
+# Astronomy / solar calculations, if used by the project
+skyfield>=1.53,<2.0
+jplephem>=2.22,<3.0
+sgp4>=2.24,<3.0
+
+# Dev tool
+black>=25.1,<26.0

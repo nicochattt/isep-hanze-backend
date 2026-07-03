@@ -1,0 +1,19 @@
+{
+  "solar_pv": {
+    "maxProduction": 3,
+    "orientation": 1,
+    "inclination": 1
+  },
+  "wind": {
+    "max_production": 1000,
+    "cut_in_speed": 3.0,
+    "rated_speed": 17.0,
+    "cut_out_speed": 25.0,
+    "rotor_diameter": 82.0,
+    "capital_cost": 1300000.0,
+    "operational_life": 20,
+    "opex_per_kwh": 0.012,
+    "hub_height": 100,
+    "measurement_height": 10
+  }
+}
